@@ -38,6 +38,27 @@ Popup or dialog in VS Code
 
 Every source is optional. If GitHub, Jira or Slack isn't connected, that part is simply skipped.
 
+### Example: the hover popup
+
+```
+Backstory
+Why this code exists (AI summary):
+This check sends payments above 49,999 to manual review, because an RBI rule (Jira PAY-231) requires it.
+-------------------------------------------------------------
+"PAY-231: Add manual review for high payments"
+Changed by Amit Sharma on 12 Mar 2025
+Commit: 4d48485
+Skipped formatting-only commits: "Fix lint warnings" (a3109ef), "Run prettier" (41b0f1f)
+-------------------------------------------------------------
+Pull request #482: RBI compliance check
+-------------------------------------------------------------
+Jira PAY-231: RBI compliance for high payments
+Story, status: Done
+-------------------------------------------------------------
+Slack: #payments-team, amit, 12 Mar 2025
+RBI says payments above 50k need manual review. Can we do this before Friday?
+```
+
 ## Getting started
 
 1. Install [Ollama](https://ollama.com) and download the model:
