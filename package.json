@@ -1,0 +1,63 @@
+{
+  "name": "backstory",
+  "displayName": "Backstory",
+  "description": "Every line of code has a backstory. Hover over any line to see why it exists.",
+  "version": "0.0.7",
+  "publisher": "backstory",
+  "engines": {
+    "vscode": "^1.82.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "backstory.whyIsThisHere",
+        "title": "Backstory: Why is this here?"
+      },
+      {
+        "command": "backstory.setGitHubToken",
+        "title": "Backstory: Set GitHub Token"
+      },
+      {
+        "command": "backstory.connectJira",
+        "title": "Backstory: Connect Jira"
+      },
+      {
+        "command": "backstory.connectSlack",
+        "title": "Backstory: Connect Slack"
+      },
+      {
+        "command": "backstory.askQuestion",
+        "title": "Backstory: Ask a question about this line"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "backstory.whyIsThisHere",
+          "group": "navigation"
+        },
+        {
+          "command": "backstory.askQuestion",
+          "group": "navigation"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Backstory",
+      "properties": {
+        "backstory.aiModel": {
+          "type": "string",
+          "default": "llama3.2",
+          "description": "The Ollama AI model Backstory uses to explain why code exists. Download it first in a terminal with: ollama pull <model name>"
+        }
+      }
+    }
+  }
+}
